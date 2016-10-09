@@ -9,6 +9,10 @@ Basic command line interpreter with support of weak and strong quoting, some com
 
 **NOTE**: any other command will be executed in external shell 
 
+#Source code
+
+Can be found [here](https://github.com/fbocharov/au-design/pull/1)
+
 #Installation
 
 1. Clone repository
